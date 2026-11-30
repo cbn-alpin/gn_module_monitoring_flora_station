@@ -9,6 +9,6 @@ export class TaxonService {
   constructor(
     private config: ConfigService,
   ) {
-    this.searchApiEndPoint = `${this.config.API_TAXHUB}/taxref/search/lb_nom`;
+    this.searchApiEndPoint = `${this.config.API_ENDPOINT}/taxhub/taxref/search/lb_nom`;
   }
 }

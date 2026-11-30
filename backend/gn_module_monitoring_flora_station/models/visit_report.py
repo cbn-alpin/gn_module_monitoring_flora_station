@@ -49,7 +49,6 @@ class MfsPlotSurvey(MonitoringFloreStation):
         backref="id_plot_survey_p",
     )
 
-    t_base_visit = DB.relationship(TBaseVisits)
     t_plot = DB.relationship(
         "gn_module_monitoring_flora_station.models.plot.MfsPlot"
     )
