@@ -55,5 +55,4 @@ class MfsVisitDisturbance(MonitoringFloreStation):
         nullable=False,
     )
 
-    t_base_visit = DB.relationship(TBaseVisits)
     t_nomenclature = DB.relationship(TNomenclatures)
