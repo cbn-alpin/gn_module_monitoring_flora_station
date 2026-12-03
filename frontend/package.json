@@ -1,6 +1,6 @@
 {
   "name": "monitoring_flore_station",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Flora Station Monitoring module",
   "license": "GPLv3",
   "dependencies": {
