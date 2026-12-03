@@ -13,6 +13,15 @@ et ce projet adhère à [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 ### 🔄 Changements
 
+## [1.1.0] - 2026-12-03
+
+### 🐛 Corrections
+
+- Suppression des warnings python version
+- Suppressions des warnings SQLAlchemy overlaps
+
+### 🔄 Changements
+
 - Mise à jour de la LICENCE dans pyproject.toml
 - Mise à jour des chemins de traductions
 - Ajout du champ multiSelect dans pnx-observers

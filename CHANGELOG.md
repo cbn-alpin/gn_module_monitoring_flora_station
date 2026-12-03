@@ -13,6 +13,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### 🔄 Changed
 
+## [1.1.0] - 2026-12-03
+
+### 🐛 Fixed
+
+- Fix python version warnings
+- Fix SQLAlchemy overlaps warnings
+
+### 🔄 Changed
+
 - Update LICENCE declaration in pyproject.toml
 - Updating to new i18n paths
 - Adding the new multiSelect parameters to pnx-observers and setting it to true to keep the multi observers input behaviour
